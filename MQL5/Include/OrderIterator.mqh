@@ -305,7 +305,7 @@ void COrderIterator::Iterate(const double order_price)
             COrderIterator *OI_new_b;
             if (!hedging) OI_new_b = new COrderIterator(Status, RO, current_price, unrealized_profit, realized_profit, mode);
             else OI_new_b = new COrderIterator(StatusHedging, RO, current_price, unrealized_profit, realized_profit, mode);
-            OI_new_b.skip_above = skip;
+            if (!hedging) OI_new_b.skip_above = skip; // Cannot optimize that way in Netting.
             OI_new_b.point = point;
             OI_new_b.Iterate(op_below);
             delete OI_new_b;

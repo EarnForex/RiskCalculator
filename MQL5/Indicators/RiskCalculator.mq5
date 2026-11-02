@@ -4,7 +4,7 @@
 //+------------------------------------------------------------------+
 #property copyright "Copyright © 2026, EarnForex.com"
 #property link      "https://www.earnforex.com/metatrader-indicators/Risk-Calculator/"
-#property version   "1.16"
+#property version   "1.16a"
 #property icon      "\\Files\\EF-Icon-64x64px.ico"
 #property indicator_separate_window
 #property indicator_plots 0
